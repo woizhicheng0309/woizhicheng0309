@@ -13,7 +13,7 @@ Bachelor's Degree in Psychology @ Tunku Abdul Rahman University 🇲🇾
 
 ### [MediCare](https://github.com/woizhicheng0309/MediCare) (Working on this currently 😄)
 
-A TPA service managing healthcare benefits for companies. Inspired by my working experience @ ASP Medical Group 🇲🇾 to solve real challenges I experienced as Assistance Manager of Helpdesk department. 
+A TPA service managing healthcare benefits for companies. Inspired by my working experience @ ASP Medical Group 🇲🇾 to solve real challenges I experienced as Assistance Manager of Helpdesk department. Using React as frontend and PHP-FPM & Nginx as backend.
 
 ### [Notely](https://github.com/woizhicheng0309/learn-cicd-starter)
 
