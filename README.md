@@ -40,9 +40,10 @@ An ideal to keep your users entertained when your web services is under maintena
 - **2025** — Teaching Assistant, Programming I & II @ Feng Chia University 🇹🇼
 - **2026** — Teaching Assistant, Programming I & II; Programming and Problem Solving @ Feng Chia University 🇹🇼
 - **2024–2026** — Graduate Students Data Analysis: Managing survey team and prepared annual reports submitting to Ministry of Education @ Feng Chia University 🇹🇼
-
+  
 ### Competitions & Academic Projects
 
+- **2026 Innoserve LaborOD : First Place 🏆** - Eye of Horus, AI Occupational Safety Risk Audit System with RAG (https://www.iecs.fcu.edu.tw/news/林佩蓉老師指導團隊榮獲第31屆大專校院資訊應用服務創新競賽第一名/)
 - **2025 AI CUP Award : First Place 🏆** — Computed Tomography Myocardium Image Segmentation II Aortic Valve Object Detection
 - **2026 NSTC Undergraduate Research Project🇹🇼 : 115-2813-C-035-129**  —  Research on an AI and MR Based Intervention System for Internet Addiction Among University Students. Aiming for reducing Internet Addiction, combining Meta Quest3, Emotiv Insight for brain wave detection, Polar Verity Sense for HRV  
 
